@@ -17,14 +17,14 @@ Ventimate is a DIY smart air purifier that monitors and improves your indoor air
 - **Beautiful Display**: OLED screen showing real-time air quality metrics
 - **Laser-Cut Housing**: Elegant wooden enclosure that fits seamlessly in your home
 
-## 🖼️ Responsive Images
+## 🖼️ GitHub-Optimized Images
 
-The tutorial includes responsive images that automatically adapt to your device:
+The tutorial uses GitHub-compatible markdown image syntax:
 
-- **Mobile devices** (≤768px): Optimized smaller images for faster loading
-- **Desktop screens** (>768px): Full-resolution images for detailed viewing
-- **Modal viewing**: Click any image to view it in full-screen modal
-- **Keyboard support**: Press `Escape` to close modal views
+- **High-quality images**: Full-resolution images display properly on all devices
+- **Direct image links**: Click any image to open it in a new tab for detailed viewing
+- **Mobile-friendly**: Images automatically scale to fit smaller screens
+- **Standard markdown**: Compatible with GitHub's markdown renderer
 
 ## 🛠️ Technical Features
 
@@ -51,9 +51,14 @@ The tutorial includes responsive images that automatically adapt to your device:
 4. **Install Software**: Use the [Installation](Install.md) guide to flash ESPHome
 5. **Configure Home Assistant**: Add the ESPHome integration and enjoy your smart air purifier!
 
-## 📱 Mobile-Friendly
+## 📱 GitHub-Friendly
 
-This documentation is optimized for both desktop and mobile viewing. The responsive design ensures you can follow the tutorial whether you're at your workbench with a laptop or checking steps on your phone.
+This documentation is optimized for GitHub's markdown renderer:
+
+- **Pure markdown**: No custom HTML or JavaScript that GitHub might strip
+- **Standard image syntax**: Uses `![alt text](image_url)` format for maximum compatibility
+- **Mobile responsive**: GitHub's built-in responsive design handles different screen sizes
+- **Cross-platform**: Works perfectly in GitHub's web interface, mobile app, and any markdown viewer
 
 ## 🔗 Related Projects
 
