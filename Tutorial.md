@@ -36,13 +36,21 @@ After this, I glued the filter guides in the correct place.
 
 ![Glue filter guides](images/tutorial/11-glue_filter_guides.png)
 
-Subsequently, I glued all the sides to each other. It is best to take a straight surface to which you press the bottom parts while glueing, such that when everything is glued together, the air purifier does not wobble. I used some leftover plywood for this which I held down with a filled water bottle.
+Subsequently, I glued all the sides to each other. It is best to take a straight surface to which you press the bottom parts while glueing, such that when everything is glued together, the air purifier does not wobble. I used some leftover plywood for this which I held down with a filled water bottle. Be mindful with the order and orientation of the pieces. The picture below shows how the four pieces should be glued together.
 
 ![Glue sides](images/tutorial/12-glue_sides.png)
+![Glue sides 2](images/tutorial/12-glue_sides_2.png)
 
 While the glue is drying, apply the LEDs to the middle piece. Carefully cut the LED strip in four segments of three LEDs. Connect two connectors to three of the segments, and only one to the fourth. Cut three pieces of 6.5cm, and one piece of around 25cm of the LED cable. Then, carefully apply the LED segments on the piece that supports the filter. Put the filter already in place such that you do not accidentally stick the LEDs too close to the filter. Also ensure not to stick the LEDs over the edge of the wood. After you stuck the LEDs to the wood, insert the cable in the connectors of adjacent LED segments and firmly press the connector to close it and make good contact with the wire. Be sure that the orientation of the wire in each of the connectors is the same. The long wire segment goes to the first LED segment located next to the hole. This hole feeds the wire through the fan section to the electronics. The final result should be as in the picture below.
 
 ![Apply LEDs](images/tutorial/13-apply_leds.png)
+
+Now attach the 4 outside pieces to the center pieces. Start by mounting the middle pieces to the outside piece that will have the OLED display, as shown in the picture below.
+![Connect middle to sides](images/tutorial/18-Insert_middle_1.png)
+Apply glue everywhere the wood touches each other, as shown below.
+![Connect middle to sides 2](images/tutorial/18-Insert_middle_4.png)
+Basically roll the outer parts around the middle secions, as shown in following figure.
+![Connect middle to sides 2](images/tutorial/18-Insert_middle_2.png)
 
 ## ESPHome
 
