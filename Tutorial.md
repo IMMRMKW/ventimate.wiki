@@ -49,11 +49,11 @@ Now attach the 4 outer pieces to the center pieces. Start by mounting the middle
 
 ![Connect middle to sides 1](images/tutorial/18-insert_middle_1.png)
 
-Apply glue everywhere the wood pieces touch each other, as shown below.
+Apply glue everywhere the wood pieces touch each other.
 
 ![Connect middle to sides 2](images/tutorial/21-insert_middle_4.png)
 
-Essentially, roll the outer parts around the middle sections, as shown in the following figure.
+Essentially, roll the outer parts around the middle sections.
 
 ![Connect middle to sides 3](images/tutorial/19-insert_middle_2.png)
 
